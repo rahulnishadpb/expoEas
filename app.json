@@ -1,0 +1,9 @@
+{
+  "name": "expoEas",
+  "displayName": "expoEas",
+  "extra": {
+    "eas": {
+      "projectId": "3250b66f-ca65-48fc-a35f-0bc111ad4281"
+    }
+  }
+}
