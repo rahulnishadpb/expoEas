@@ -117,7 +117,7 @@ function AppContent() {
         {/* Header */}
         <View style={styles.header}>
           <Text style={[styles.headerTitle, {color: textColor}]}>
-            PB Demo App
+            PB Demo App from Expo Eas
           </Text>
           <Text style={[styles.headerSubtitle, {color: subtextColor}]}>
             React Native + Policybazaar

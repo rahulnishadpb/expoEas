@@ -1,9 +1,23 @@
 {
   "name": "expoEas",
   "displayName": "expoEas",
-  "extra": {
-    "eas": {
-      "projectId": "3250b66f-ca65-48fc-a35f-0bc111ad4281"
+  "expo": {
+    "name": "expoEas",
+    "slug": "expoeas",
+    "ios": {
+      "bundleIdentifier": "ae.policybazaar"
+    },
+    "android": {
+      "package": "ae.policybazaar"
+    },
+    "runtimeVersion": "1.0.0",
+    "updates": {
+      "url": "https://u.expo.dev/bdc5985a-90ef-4443-9f0c-b37ef3fecf27"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "bdc5985a-90ef-4443-9f0c-b37ef3fecf27"
+      }
     }
   }
 }
