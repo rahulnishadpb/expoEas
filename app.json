@@ -1,6 +1,4 @@
 {
-  "name": "expoEas",
-  "displayName": "expoEas",
   "expo": {
     "name": "expoEas",
     "slug": "expoeas",
@@ -12,12 +10,15 @@
     },
     "runtimeVersion": "1.0.0",
     "updates": {
-      "url": "https://u.expo.dev/bdc5985a-90ef-4443-9f0c-b37ef3fecf27"
+      "url": "https://u.expo.dev/bdc5985a-90ef-4443-9f0c-b37ef3fecf27",
+      "enabled": true,
+      "checkAutomatically": "ON_LOAD"
     },
     "extra": {
       "eas": {
         "projectId": "bdc5985a-90ef-4443-9f0c-b37ef3fecf27"
       }
-    }
+    },
+    "owner": "policybazaaruae"
   }
 }

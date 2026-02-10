@@ -23,15 +23,32 @@ class AppDelegate: ExpoAppDelegate {
     reactNativeFactory = factory
     bindReactNativeFactory(factory)
 
-    window = UIWindow(frame: UIScreen.main.bounds)
-
-    factory.startReactNative(
-      withModuleName: "expoEas",
-      in: window,
-      launchOptions: launchOptions
-    )
+    #if os(iOS) || os(tvOS)
+        window = UIWindow(frame: UIScreen.main.bounds)
+        factory.startReactNative(
+          withModuleName: "main",
+          in: window,
+          launchOptions: launchOptions)
+    #endif
 
     return super.application(application, didFinishLaunchingWithOptions: launchOptions)
+  }
+  public override func application(
+    _ app: UIApplication,
+    open url: URL,
+    options: [UIApplication.OpenURLOptionsKey: Any] = [:]
+  ) -> Bool {
+    return super.application(app, open: url, options: options) || RCTLinkingManager.application(app, open: url, options: options)
+  }
+
+  // Universal Links
+  public override func application(
+    _ application: UIApplication,
+    continue userActivity: NSUserActivity,
+    restorationHandler: @escaping ([UIUserActivityRestoring]?) -> Void
+  ) -> Bool {
+    let result = RCTLinkingManager.application(application, continue: userActivity, restorationHandler: restorationHandler)
+    return super.application(application, continue: userActivity, restorationHandler: restorationHandler) || result
   }
 }
 

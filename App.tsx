@@ -1,3 +1,4 @@
+import { useEffect, useCallback } from 'react';
 import {
   StatusBar,
   StyleSheet,
@@ -8,11 +9,20 @@ import {
   TouchableOpacity,
   Linking,
   Image,
+  Alert,
 } from 'react-native';
 import {
   SafeAreaProvider,
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
+import * as Updates from 'expo-updates';
+
+
+const updates = {
+  channel: Updates.channel,
+  runtime: Updates.runtimeVersion,
+};
+Alert.alert('Updates Debug', JSON.stringify(updates));
 
 const COLORS = {
   primary: '#0A84FF',
@@ -92,6 +102,36 @@ const INSURANCE_PRODUCTS = [
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
 
+  const onFetchUpdateAsync = useCallback(async () => {
+    // Skip update checks in development / Expo 
+    try {
+      const update = await Updates.checkForUpdateAsync();
+      if (update.isAvailable) {
+        await Updates.fetchUpdateAsync();
+        Alert.alert(
+          'Update Available',
+          'A new version has been downloaded. Restart the app to apply the update.',
+          [
+            { text: 'Later', style: 'cancel' },
+            {
+              text: 'Restart Now',
+              onPress: async () => {
+                await Updates.reloadAsync();
+              },
+            },
+          ],
+        );
+      }
+    } catch (error) {
+      // Silently fail – update check errors should not disrupt the user
+      console.log('Error checking for updates:', error);
+    }
+  }, []);
+
+  useEffect(() => {
+    onFetchUpdateAsync();
+  }, [onFetchUpdateAsync]);
+
   return (
     <SafeAreaProvider>
       <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
@@ -117,7 +157,7 @@ function AppContent() {
         {/* Header */}
         <View style={styles.header}>
           <Text style={[styles.headerTitle, {color: textColor}]}>
-            PB Demo App from Expo Eas
+            PB Demo App With Expo Updates
           </Text>
           <Text style={[styles.headerSubtitle, {color: subtextColor}]}>
             React Native + Policybazaar
