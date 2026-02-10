@@ -3,6 +3,9 @@ import Expo
 import React
 import React_RCTAppDelegate
 import ReactAppDependencyProvider
+import Firebase
+import SplashScreen
+import RNAppleHealthKit
 
 @main
 class AppDelegate: ExpoAppDelegate {
@@ -19,6 +22,8 @@ class AppDelegate: ExpoAppDelegate {
     let factory = ExpoReactNativeFactory(delegate: delegate)
     delegate.dependencyProvider = RCTAppDependencyProvider()
 
+    FirebaseApp.configure()
+
     reactNativeDelegate = delegate
     reactNativeFactory = factory
     bindReactNativeFactory(factory)
@@ -30,6 +35,8 @@ class AppDelegate: ExpoAppDelegate {
           in: window,
           launchOptions: launchOptions)
     #endif
+
+    SplashScreen.setupLottieSplash(in: window, lottieName: "logo", backgroundColor: UIColor.white, forceToCloseByHideMethod: false)
 
     return super.application(application, didFinishLaunchingWithOptions: launchOptions)
   }

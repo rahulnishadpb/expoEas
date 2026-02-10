@@ -1,0 +1,200 @@
+{
+    "className": "",
+    "titleText": "Need some more details to show the best quote for You!",
+    "fields": [
+        {
+            "key": 0,
+            "fieldId": "NoOfEmployeesDD",
+            "dataType": 2,
+            "reqParamName": "NoOfEmployeesDD",
+            "inputType": "input",
+            "label": "Total Number of Employees",
+            "displayFormat": "",
+            "className": "input--control-fm p-relative ",
+            "fieldDataType": 2,
+            "dependencies": [
+                {
+                    "id": "adminEmployeeCountDD",
+                    "value": null
+                },
+                {
+                    "id": "nonAdminEmployeeCountDD",
+                    "value": null
+                }
+            ],
+            "attributes": {
+                "keyboardType": "default",
+                "required": true,
+                "disabled": false,
+                "placeholder": "Total Number of Employees",
+                "width": "100%",
+                "type": "text",
+                "fieldType": "number",
+                "formatInput": true
+            },
+            "validations": [
+                {
+                    "type": "required",
+                    "errorMessage": "Field is required"
+                },
+                {
+                    "type": "custom",
+                    "fieldIds": [
+                        "adminEmployeeCountDD",
+                        "nonAdminEmployeeCountDD"
+                    ],
+                    "errorMessage": "Total number of employees should be equal to the sum of Admin and Non Admin Employees",
+                    "constraints": {
+                        "equations": [
+                            {
+                                "equation": "NoOfEmployeesDD == adminEmployeeCountDD + nonAdminEmployeeCountDD",
+                                "keys": [
+                                    {
+                                        "type": "number",
+                                        "key": "NoOfEmployeesDD"
+                                    },
+                                    {
+                                        "type": "number",
+                                        "key": "adminEmployeeCountDD"
+                                    },
+                                    {
+                                        "type": "number",
+                                        "key": "nonAdminEmployeeCountDD"
+                                    }
+                                ],
+                                "id": "eq1"
+                            }
+                        ],
+                        "masterEquation": "eq1"
+                    }
+                }
+            ]
+        },
+        {
+            "key": 0,
+            "compoundFieldId": 1,
+            "fieldId": "adminEmployeeCountDD",
+            "reqParamName": "adminEmployeeCountDD",
+            "inputType": "input",
+            "dataType": 2,
+            "label": "Admin Employees",
+            "displayFormat": "",
+            "fieldDataTypeId": 2,
+            "dependentFields": [
+                "NoOfEmployeesDD"
+            ],
+            "attributes": {
+                "tooltip": "Total number of employees handling all the office related work",
+                "keyboardType": "default",
+                "required": true,
+                "disabled": false,
+                "placeholder": "Admin Employees",
+                "width": "100%",
+                "type": "text",
+                "fieldType": "number",
+                "formatInput": true
+            },
+            "validations": [
+                {
+                    "type": "required",
+                    "errorMessage": "Field is required"
+                }
+            ]
+        },
+        {
+            "key": 0,
+            "compoundFieldId": 1,
+            "fieldId": "adminEmployeeWagesDD",
+            "reqParamName": "adminEmployeeWagesDD",
+            "inputType": "input",
+            "dataType": 2,
+            "label": "Admin Employees wages",
+            "displayFormat": "",
+            "fieldDataTypeId": 2,
+            "attributes": {
+                "keyboardType": "default",
+                "required": true,
+                "disabled": false,
+                "placeholder": "Admin Employees wages",
+                "width": "100%",
+                "tooltip": "Total amount of wages paid to all admin employees annually",
+                "unit": "AED",
+                "type": "text",
+                "fieldType": "number",
+                "formatInput": true
+            },
+            "validations": [
+                {
+                    "type": "required",
+                    "errorMessage": "Field is required"
+                }
+            ]
+        },
+        {
+            "key": 0,
+            "compoundFieldId": 2,
+            "fieldId": "nonAdminEmployeeCountDD",
+            "reqParamName": "nonAdminEmployeeCountDD",
+            "inputType": "input",
+            "dataType": 2,
+            "label": "Non Admin Employees",
+            "displayFormat": "",
+            "fieldDataTypeId": 2,
+            "dependentFields": [
+                "NoOfEmployeesDD"
+            ],
+            "attributes": {
+                "tooltip": "Total number of employees working out of client site, offshore and other out of office work",
+                "keyboardType": "default",
+                "required": true,
+                "disabled": false,
+                "placeholder": "Non Admin Employees",
+                "width": "100%",
+                "type": "text",
+                "fieldType": "number",
+                "formatInput": true
+            },
+            "validations": [
+                {
+                    "type": "required",
+                    "errorMessage": "Field is required"
+                }
+            ]
+        },
+        {
+            "key": 0,
+            "compoundFieldId": 2,
+            "fieldId": "nonAdminEmployeeWagesDD",
+            "reqParamName": "nonAdminEmployeeWagesDD",
+            "inputType": "input",
+            "dataType": 2,
+            "label": "Non admin employees wages",
+            "displayFormat": "",
+            "fieldDataTypeId": 2,
+            "attributes": {
+                "tooltip": "Total amount of wages paid to all non admin employees annually",
+                "keyboardType": "default",
+                "required": true,
+                "disabled": false,
+                "placeholder": "Non admin employees wages",
+                "width": "100%",
+                "unit": "AED",
+                "type": "text",
+                "fieldType": "number",
+                "formatInput": true
+            },
+            "validations": [
+                {
+                    "type": "required",
+                    "errorMessage": "Field is required"
+                }
+            ]
+        }
+    ],
+    "footer": {
+      "fieldId": "submit",
+      "inputType": "button",
+      "label": "Submit",
+      "submitOnChange": true
+    }
+}

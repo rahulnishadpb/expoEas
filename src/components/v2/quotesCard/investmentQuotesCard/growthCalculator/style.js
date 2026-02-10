@@ -1,0 +1,245 @@
+import {Platform, StyleSheet} from 'react-native';
+import {
+  generateBoxTopShadowStyle,
+  margin,
+  padding,
+} from '../../../../../utilities/Style';
+import getColors from '../../../../../utilities/Color';
+
+const createStyles = () => {
+  const Colors = getColors();
+  return StyleSheet.create({
+    growthContainer: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      ...margin('1.5%'),
+      ...padding('1.5%'),
+    },
+    topContainer1: {
+      flex: 1,
+      backgroundColor: Colors.WHITE,
+      marginTop: 40,
+    },
+    tabsContainer: {
+      ...padding('0.5%'),
+      ...margin('2.5%', '1.5%', '1.5%', '1.5%'),
+      justifyContent: 'center',
+      width: '100%',
+    },
+    tabContainer: {
+      flexDirection: 'row',
+    },
+    investSliderSection: {
+      ...margin('1.5%'),
+      ...padding('1.5%'),
+    },
+    perText: {
+      color: Colors.V2_Text,
+      fontSize: 12,
+    },
+    filterContainer: {
+      borderWidth: 0.5,
+      borderRadius: 20,
+      marginHorizontal: 3,
+      marginBottom: 4,
+      borderColor: Colors.BLUE_THEME,
+      justifyContent: 'center',
+      alignItems: 'center',
+    },
+    filter1Container: {
+      borderWidth: 0.5,
+      borderRadius: 20,
+      marginHorizontal: 3,
+      marginBottom: 4,
+      backgroundColor: Colors.BLUE_THEME,
+      borderColor: Colors.BLUE_THEME,
+      justifyContent: 'center',
+      alignItems: 'center',
+    },
+    filterText: {
+      color: Colors.BLUE_THEME,
+      fontSize: 13,
+      fontWeight: '400',
+      ...padding(5),
+    },
+    filter1Text: {
+      color: Colors.WHITE,
+      fontSize: 13,
+      fontWeight: '400',
+      ...padding(5),
+    },
+    boldText: {
+      fontSize: 16,
+      color: Colors.V2_Text,
+      fontWeight: '600',
+    },
+    checkmarkContainer: {
+      justifyContent: 'center',
+      alignItems: 'center',
+      height: 20,
+      width: 20,
+      borderRadius: 100,
+      marginRight: 8,
+      borderWidth: 1,
+      borderColor: Colors.GRAY_LINE,
+      backgroundColor: Colors.WHITE,
+    },
+    checkmarkContainer1: {
+      height: 10,
+      width: 10,
+      borderRadius: 100,
+      borderWidth: 1,
+      ...padding('1.5%'),
+      borderColor: Colors.BLUE1,
+      backgroundColor: Colors.BLUE1,
+    },
+    selectedCheckmark: {
+      borderColor: Colors.GREEN,
+      backgroundColor: Colors.GREEN,
+    },
+    checkmark: {
+      color: Colors.WHITE,
+      fontSize: 12,
+      textAlign: 'center',
+      fontWeight: 'bold',
+    },
+    checkmarkText: {color: Colors.BLUE1},
+    label: {
+      margin: 8,
+    },
+    selectCurrency: {
+      flexDirection: 'row',
+      ...padding('1.5%'),
+      ...margin('1.5%'),
+    },
+    currencyText: {
+      fontSize: 14,
+      fontWeight: 'bold',
+      color: Colors.V2_Text,
+    },
+    inputFieldContainer: {
+      borderWidth: 1,
+      borderColor: Colors.GRAY,
+      borderRadius: 6,
+      ...padding('3.5%'),
+      ...margin('2.5%'),
+      width: '96%',
+      // alignSelf: 'center',
+    },
+    endText: {
+      textAlign: 'right',
+      fontSize: 14,
+      color: Colors.GRAY_BLACK,
+      fontWeight: 'bold',
+    },
+    upperSection: {
+      position: 'absolute',
+      bottom: 38,
+      backgroundColor: Colors.WHITE,
+      zIndex: 1,
+      ...margin(0, 0, 0, 20),
+    },
+    upperText: {
+      fontSize: 14,
+      color: Colors.V2_Text,
+      fontWeight: '600',
+    },
+    sliderSection: {
+      ...padding('1.5%'),
+      ...margin('1.5%'),
+      flexDirection: 'row',
+      alignItems: 'center',
+      justifyContent: 'space-between',
+    },
+    fieldBox: {
+      borderWidth: 1,
+      borderColor: Colors.GRAY,
+      borderRadius: 7,
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      width: '30%',
+      ...padding('2.5%'),
+      ...margin('0.5%'),
+    },
+    bottomContainer: {
+      borderTopWidth: 0.5,
+      ...padding('1.5%'),
+      ...margin('1.5%'),
+      flexDirection: 'row',
+      justifyContent: 'space-evenly',
+      borderColor: Colors.GRAY,
+      width: '100%',
+      bottom: 0,
+    },
+    investContainer: {
+      borderWidth: 1,
+      width: '40%',
+      borderRadius: 7,
+      alignItems: 'center',
+      borderColor: Colors.BLUE1,
+      backgroundColor: Colors.BLUE1,
+      ...padding('1.5%'),
+    },
+    investContainer1: {
+      borderWidth: 1,
+      width: '40%',
+      borderRadius: 7,
+      alignItems: 'center',
+      borderColor: Colors.GREEN9,
+      backgroundColor: Colors.GREEN9,
+      ...padding('1.5%'),
+    },
+    text1: {
+      color: 'white',
+      fontSize: 16,
+    },
+    text2: {
+      color: 'white',
+      fontSize: 16,
+      fontWeight: 'bold',
+    },
+    progressChart: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      alignItems: 'center',
+      ...padding('2.5%'),
+      ...margin('2.5%'),
+    },
+    progressChart1: {
+      width: '15%',
+      alignItems: 'center',
+      justifyContent: 'center',
+    },
+    reportSection: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      ...padding('2.5%'),
+      ...margin('0%', '2.5%', '0%', '2.5%'),
+    },
+    sliderSection1: {
+      // ...padding('2.5%'),
+      // ...margin('1.5%'),
+      marginTop: 20,
+    },
+    expectedReturnSection: {
+      backgroundColor: Colors.BLUE10,
+      height: 10,
+      width: 10,
+      borderRadius: 100,
+    },
+    expectedReturnSection1: {
+      backgroundColor: Colors.LIGHTEST_BLUE1,
+      height: 10,
+      width: 10,
+      borderRadius: 100,
+    },
+    investAmountSection: {
+      backgroundColor: Colors.LIGHTEST_BLUE1,
+      height: 5,
+      width: '100%',
+    },
+    ...(Platform.OS == 'ios' &&
+      generateBoxTopShadowStyle(2, -2, '#a9c8ff', 0.8, 5, 5, '#a9c8ff')),
+  });
+};
+export default createStyles;

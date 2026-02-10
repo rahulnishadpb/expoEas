@@ -1,0 +1,412 @@
+import {StyleSheet, Dimensions} from 'react-native';
+import {
+  generateBoxTopShadowStyle,
+  margin,
+  padding,
+} from '../../../../utilities/Style';
+import {generateboxBottomShadowStyle} from '../../../../utilities/Style';
+import getColors from '../../../../utilities/Color';
+const {height, width} = Dimensions.get('screen');
+
+const createStyles = () => {
+  const Colors = getColors();
+  return StyleSheet.create({
+    travelInsuranceCard: {
+      backgroundColor: Colors.BG_DARK,
+      borderWidth: 1,
+      borderRadius: 10,
+      borderColor: Colors.CARD_BORDER,
+      flexDirection: 'row',
+      flexWrap: 'wrap',
+      ...margin('1.5%'),
+    },
+    offerDescriptionSection: {
+      flexDirection: 'row',
+      justifyContent: 'flex-start',
+      // marginBottom: '1.5%',
+      backgroundColor: Colors.LIGHTEST_GREEN,
+      borderTopLeftRadius: 10,
+    },
+    offersDescriptionText: {
+      fontSize: 12,
+      color: 'white',
+      padding: '1.0%',
+      fontWeight: 'bold',
+    },
+    travelInsuranceCard1: {
+      width: '100%',
+      paddingHorizontal: '2.5%',
+      marginVertical: '2.5%',
+    },
+    insuranceCardSection: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      width: '100%',
+    },
+    providerImg: {
+      height: 50,
+      width: 100,
+      resizeMode: 'cover',
+    },
+    providerLogoContainer: {
+      width: '30%',
+      borderWidth: 0.5,
+      borderColor: Colors.GRAY,
+      backgroundColor: 'white',
+      borderRadius: 5,
+    },
+    planNameContainer: {
+      width: '60%',
+      ...margin('0%', '0%', '0%', '2.5%'),
+    },
+    planNameText: {
+      fontSize: 14,
+      fontWeight: '600',
+      color: Colors.V2_Text,
+    },
+    providerNameText: {
+      fontSize: 14,
+      // color: Colors.GRAY_TEXT,
+      color: Colors.V2_Text,
+    },
+    limitValueAmountContainer: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      alignItems: 'center',
+      ...margin('1.5%', 0),
+    },
+    limitNameText: {
+      fontSize: 12,
+      color: Colors.NAME_TEXT_V2,
+      fontWeights: '400',
+    },
+    limitValueText: {
+      color: Colors.V2_Text,
+      fontSize: 12,
+      fontWeight: 'bold',
+    },
+    instantIssuanceContainer: {
+      flexDirection: 'row',
+      width: '100%',
+      justifyContent: 'space-between',
+      alignItems: 'center',
+      ...padding('2.5%', '2.5%'),
+    },
+    instantIssuanceContainer1: {
+      width: '30%',
+      // ...margin('1.5%'),
+    },
+    instantIssuanceText: {
+      fontSize: 12,
+      ...margin('1.5%'),
+      fontWeight: '600',
+      color: Colors.V2_Text,
+    },
+    inclusionContainer: {
+      ...padding('1.5%'),
+    },
+    inclusionContainer2: {
+      width: '30%',
+    },
+    premiumContainer: {
+      width: '100%',
+      borderRadius: 5,
+      backgroundColor: Colors.DARK_ORANGEBUTTON,
+      ...padding('5%'),
+    },
+    premiumValueText: {
+      color: 'white',
+      textAlign: 'center',
+      fontSize: 12,
+      fontWeight: 'bold',
+    },
+    memberPremiumSection: {
+      flexWrap: 'wrap',
+      flexDirection: 'row',
+      justifyContent: 'center',
+      alignItems: 'center',
+      width: '25%',
+      // ...margin('1.5%'),
+    },
+    memberPremiumText: {
+      fontSize: 11,
+      color: Colors.V2_Text,
+      textAlign: 'center',
+      ...margin('0.5%'),
+    },
+    informationIcon: {
+      height: 12,
+      width: 12,
+      ...margin('1.5%'),
+    },
+    greyline: {
+      borderBottomWidth: 1,
+      borderColor: Colors.BORDER2,
+      ...margin('2.5%', 0),
+      width: '100%',
+    },
+    inclusionSection1: {
+      ...margin('2.5%'),
+      justifyContent: 'center',
+      alignItems: 'center',
+      flexDirection: 'row',
+    },
+    inclusionSection2: {
+      flexDirection: 'row',
+      justifyContent: 'space-evenly',
+      alignItems: 'center',
+      ...margin('2.5%', '0%', '0%', '0%'),
+    },
+    inclusionText: {
+      fontSize: 14,
+      color: Colors.V2_Text,
+    },
+    inclusionImg: {
+      justifyContent: 'center',
+      alignItems: 'center',
+      marginLeft: '2.5%',
+      width: '30%',
+    },
+    inclusionImg1: {
+      justifyContent: 'center',
+      alignItems: 'center',
+      ...margin('1.5%'),
+      width: '30%',
+    },
+    inclusionImg2: {
+      justifyContent: 'center',
+      alignItems: 'center',
+      ...margin('1.5%'),
+      width: '30%',
+    },
+    imgText1: {
+      textAlign: 'center',
+      color: Colors.V2_Text,
+      fontSize: 10,
+      fontWeight: '600',
+    },
+    imgText2: {
+      textAlign: 'center',
+      fontSize: 10,
+      fontWeight: '600',
+      color: Colors.TRAVEL_TEXT_GRAY,
+    },
+    bottomInclusionContainer: {
+      flexDirection: 'row',
+      alignItems: 'center',
+      width: '98%',
+      ...margin('1.5%'),
+    },
+    bottomContainer: {
+      flexDirection: 'row',
+      justifyContent: 'space-between',
+      alignItems: 'center',
+      width: '100%',
+      ...margin('2.5%', 0, 0, 0),
+      ...padding('2.5%'),
+    },
+    compareCircleSection: {
+      justifyContent: 'center',
+      alignItems: 'center',
+      height: 15,
+      width: 15,
+      borderRadius: 100,
+      marginRight: 4,
+      borderWidth: 0.5,
+    },
+    shortlistCircleSection: {
+      justifyContent: 'center',
+      alignItems: 'center',
+      height: 18,
+      width: 18,
+      borderRadius: 100,
+      marginRight: 2,
+      backgroundColor: Colors.SHORT_LIST_ICON,
+    },
+    bottomRowSection: {
+      flexDirection: 'row',
+      justifyContent: 'center',
+      alignItems: 'center',
+      borderTopRadius: 1,
+      color: Colors.CARD_BORDER,
+    },
+    shortlistText: {
+      color: Colors.BLUE_D1,
+      fontSize: 12,
+      ...margin('0%', '0%', '0%', '1.5%'),
+    },
+    checkmarkContainer: {
+      justifyContent: 'center',
+      alignItems: 'center',
+      height: 15,
+      width: 15,
+      borderRadius: 100,
+      marginRight: 4,
+      borderWidth: 1,
+      //   borderColor: Colors.BLUE_D1,
+      // backgroundColor: Colors.BLUE_D1,
+      borderColor: Colors.GRAY_LINE,
+      backgroundColor: Colors.WHITE,
+    },
+    selectedCheckmark: {
+      borderColor: Colors.GREEN,
+      backgroundColor: Colors.GREEN,
+    },
+    planDetailsText: {
+      fontSize: 12,
+      color: Colors.BLUE_D1,
+    },
+    bookmarkImg: {
+      height: 10,
+      width: 10,
+    },
+    checkmarkText: {
+      color: Colors.BLUE_D1,
+      fontSize: 12,
+    },
+    label: {
+      margin: 8,
+    },
+    bookmarkImg1: {
+      height: 20,
+      width: 20,
+      backgroundColor: Colors.WHITE,
+    },
+    checkmark: {
+      color: 'white',
+      fontSize: 12,
+      textAlign: 'center',
+      fontWeight: 'bold',
+    },
+    travellingContainer: {
+      backgroundColor: Colors.LIGHTEST_NAVYBLUE,
+      ...padding('3.5%'),
+    },
+    travellingSection: {
+      flexDirection: 'row',
+      ...margin('1.5%'),
+    },
+    multipleContainer: {
+      height: 30,
+      width: 30,
+      borderRadius: 100,
+      marginRight: '1.5%',
+      justifyContent: 'center',
+      alignItems: 'center',
+      borderColor: 'white',
+      backgroundColor: 'white',
+    },
+    multipleText: {
+      fontSize: 14,
+      color: 'white',
+      fontWeight: 'bold',
+      textAlign: 'center',
+      ...margin('1.5%'),
+    },
+    selectionBox: {
+      flexDirection: 'row',
+    },
+    singleTripSection: {
+      backgroundColor: Colors.SORT_SHADE,
+      borderRadius: 5,
+      width: parseInt(width * 0.6),
+      height: 140,
+      ...margin(parseInt(width * 0.03), parseInt(width * 0.02)),
+    },
+    singleTripSection2: {
+      backgroundColor: Colors.GREEN_BLUE1,
+      borderRadius: 5,
+      width: parseInt(width * 0.6),
+      height: 140,
+      ...margin(parseInt(width * 0.03), parseInt(width * 0.02)),
+    },
+    tripText: {
+      fontSize: 12,
+      color: Colors.DARK_BLUE,
+      fontWeight: 'bold',
+      ...margin('1.5%'),
+    },
+    tripText1: {
+      fontSize: 11,
+      color: Colors.DARK_BLUE,
+      ...margin('1.5%', '0%', '1.5%', '1.5%'),
+      lineHeight: 16,
+    },
+    bottomSelect: {
+      position: 'absolute',
+      backgroundColor: Colors.LIGHT_GRAY3,
+      ...padding('5%'),
+      bottom: 0,
+      width: '100%',
+      borderRadius: 5,
+    },
+
+    selectText: {
+      textAlign: 'center',
+      fontSize: 12,
+      fontWeight: 'bold',
+      color: Colors.GREEN8,
+    },
+    selectedText: {
+      textAlign: 'center',
+      fontSize: 12,
+      fontWeight: 'bold',
+      color: Colors.GREEN9,
+    },
+    sectionText: {
+      ...padding('2.5%'),
+      ...margin('2.5%'),
+    },
+    sectionText1: {
+      // ...padding('2.5%'),
+      // ...margin('2.5%'),
+      justifyContent: 'space-between',
+      flexDirection: 'row',
+    },
+    chevronImg: {
+      height: 10,
+      width: 10,
+    },
+    selectedCheckmarkContainer: {
+      justifyContent: 'center',
+      alignItems: 'center',
+      height: 15,
+      width: 15,
+      borderRadius: 100,
+      borderWidth: 0.5,
+      borderColor: Colors.GREEN,
+    },
+    selectedCheckmarkText: {
+      color: Colors.GREEN,
+      fontSize: 12,
+      textAlign: 'center',
+      fontWeight: 'bold',
+    },
+    noQuotesContainer: {
+      borderWidth: 0.5,
+      borderColor: Colors.BORDER1,
+      justifyContent: 'center',
+      alignItems: 'center',
+      borderRadius: 7,
+      ...margin('3.5%'),
+      ...padding('4.5%'),
+    },
+    noQuotesText: {
+      fontSize: 22,
+      textAlign: 'center',
+      fontWeight: '500',
+      ...margin('8%', '0%', '2.5%', '0%'),
+      ...padding('0.5%'),
+    },
+    noQuotesText1: {
+      fontSize: 14,
+      textAlign: 'center',
+      color: Colors.GRAY_TEXT,
+    },
+    limitTextContainer: {width: '45%', flexDirection: 'row', flexWrap: 'wrap'},
+
+    ...generateboxBottomShadowStyle(-2, 4, '#a9c8ff', 0.7, 5, 5, '#a9c8ff'),
+    ...generateBoxTopShadowStyle(2, -4, '#a9c8ff', 0.7, 5, 5, '#a9c8ff'),
+  });
+};
+export default createStyles;

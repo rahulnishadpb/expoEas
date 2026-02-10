@@ -1,0 +1,81 @@
+{
+    "titleText": "Need some more details to show the best quote for you!",
+    "className": "splash-popup",
+    "fields": [
+        {
+            "key": 1,
+            "fieldId": "sub-header",
+            "inputType": "html",
+            "info": "Your previous policy repair type",
+            "className": "modalHeading"
+        },
+        {
+            "key": 1,
+            "fieldId": "previousPolicyType",
+            "reqParamName": "previousPolicyType",
+            "inputType": "buttonGroup",
+            "displayFormat": "",
+            "submitOnChange": true,
+            "className": "btnsWrap",
+            "fetchOptions": {
+                "url": "$baseUrl/car/repair_types/$enquiryId",
+                "idKey": "id",
+                "valueKey": "name"
+            },
+            "attributes": {
+                "keyboardType": "default",
+                "required": true,
+                "disabled": false,
+                "width": "100%"
+            },
+            "validations": [
+                {
+                    "type": "required",
+                    "errorMessage": ""
+                }
+            ],
+            "dataType": "string",
+            "isConstraintFulfill": true
+        },
+        {
+            "key": 2,
+            "fieldId": "sub-header",
+            "inputType": "html",
+            "info": "Has your existing policy expired?",
+            "className": "modalHeading"
+        },
+        {
+            "key": 2,
+            "fieldId": "isPreviousPolicyExpired",
+            "reqParamName": "isPreviousPolicyExpired",
+            "inputType": "buttonGroup",
+            "displayFormat": "",
+            "className": "btnsWrap",
+            "submitOnChange": true,
+            "options": [
+                {
+                    "id": 1,
+                    "name": "YES"
+                },
+                {
+                    "id": 0,
+                    "name": "NO"
+                }
+            ],
+            "attributes": {
+                "keyboardType": "default",
+                "required": true,
+                "disabled": false,
+                "width": "100%"
+            },
+            "validations": [
+                {
+                    "type": "required",
+                    "errorMessage": ""
+                }
+            ],
+            "dataType": "string",
+            "isConstraintFulfill": true
+        }
+    ]
+}

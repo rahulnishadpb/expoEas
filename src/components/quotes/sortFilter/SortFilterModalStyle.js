@@ -1,0 +1,150 @@
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+  modalOverlay: {
+    flex: 1,
+    backgroundColor: 'rgba(0, 0, 0, 0.5)',
+    justifyContent: 'flex-end',
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+  },
+  // backdrop: {
+  //   position: 'absolute',
+  //   top: 0,
+  //   left: 0,
+  //   right: 0,
+  //   bottom: 0,
+  // },
+  modalWrapper: {
+    flex: 1,
+    backgroundColor: '#FFFFFF',
+    borderTopLeftRadius: 3,
+    borderTopRightRadius: 3,
+    maxHeight: '90%',
+    overflow: 'hidden',
+  },
+  modalBody: {
+    flex: 1,
+    paddingHorizontal: 12,
+    paddingVertical: 12,
+  },
+  header: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 12,
+    paddingBottom: 12,
+    paddingTop: 5,
+    borderBottomWidth: 1,
+    borderBottomColor: '#E5E5E5',
+  },
+  backButton: {
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+  backArrow: {
+    marginRight: 8,
+  },
+  backText: {
+    fontSize: 12,
+    fontWeight: '500',
+    color: '#333333',
+  },
+  resetButton: {
+    paddingHorizontal: 10,
+    paddingVertical: 6,
+    borderWidth: 1,
+    borderColor: '#E5E5E5',
+    borderRadius: 6,
+  },
+  resetText: {
+    fontSize: 11,
+    color: '#333333',
+  },
+  filterContainer: {
+    flex: 1,
+  },
+  filterList: {
+    flex: 1,
+  },
+  filterItem: {
+    marginBottom: 12,
+    borderWidth: 1,
+    borderColor: '#E5E5E5',
+    borderRadius: 6,
+    backgroundColor: '#FFFFFF',
+  },
+  activeFilterItem: {
+    borderColor: '#007AFF',
+    backgroundColor: '#F0F8FF',
+    borderRadius: 1,
+  },
+  filterAccordion: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    padding: 14,
+  },
+  filterName: {
+    fontSize: 12,
+    fontWeight: '500',
+    color: '#333333',
+    flex: 1,
+  },
+  asterisk: {
+    color: '#FF6B6B',
+    fontWeight: 'bold',
+  },
+  boxIcon: {
+    padding: 5,
+  },
+  activeBoxIcon: {
+    transform: [{ rotate: '180deg' }],
+  },
+  filterAccordionBody: {
+    // paddingHorizontal: 10,
+    // paddingBottom: 10,
+    // borderTopWidth: 1,
+    // borderTopColor: '#E5E5E5',
+    // marginTop: 8,
+  },
+  footer: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingTop: 12,
+    paddingBottom: 25,
+    borderTopWidth: 1,
+    borderTopColor: '#E5E5E5',
+    marginTop: 12,
+  },
+  footerResetButton: {
+    flex: 1,
+    paddingVertical: 12,
+    borderWidth: 1,
+    borderColor: '#E5E5E5',
+    borderRadius: 6,
+    marginRight: 6,
+    alignItems: 'center',
+  },
+  footerResetText: {
+    fontSize: 12,
+    color: '#333333',
+    fontWeight: '600',
+  },
+  applyButton: {
+    flex: 1,
+    paddingVertical: 12,
+    backgroundColor: '#007AFF',
+    borderRadius: 6,
+    alignItems: 'center',
+  },
+  applyText: {
+    fontSize: 12,
+    color: '#FFFFFF',
+    fontWeight: '600',
+  },
+});

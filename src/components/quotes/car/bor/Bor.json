@@ -1,0 +1,86 @@
+{
+  "fields": [
+    {
+      "fieldId": "policyNumber",
+      "fieldType": "input",
+      "label": " PolicyNumber",
+      "info": "your name",
+      "value": "",
+      "attributes": {
+        "placeholder": "policy Number",
+        "required": true,
+        "width": "100%",
+        "disabled": false,
+        "type": "text"
+      },
+      "isSearchable": true,
+      "fetch": false,
+      "constraints": null,
+      "error": false,
+      "errorMessage": "",
+      "validations": [
+        {
+          "type": "required",
+          "errorMessage": "PolicyNumber is required"
+        }
+      ]
+    },
+    {
+      "fieldId": "chassisNumber",
+      "fieldType": "input",
+      "label": " Chassis Number",
+      "info": "Chassis Number",
+      "value": "",
+      "attributes": {
+        "placeholder": "Chassis Number",
+        "notFormMember": false,
+        "required": true,
+        "defaultError": "Chassis Number Invalid",
+        "width": "100%",
+        "maxlength": 17,
+        "type": "text"
+      },
+      "isSearchable": true,
+      "fetch": false,
+      "constraints": null,
+      "error": false,
+      "errorMessage": "",
+      "validations": [
+        {
+          "type": "required",
+          "errorMessage": "ChassisNumber is required"
+        },
+        {
+          "type": "regex",
+          "pattern": "^(?=.*[A-HJ-NPR-Za-hj-npr-z])(?=.*[0-9])[A-HJ-NPR-Za-hj-npr-z0-9]{12}[0-9]{5}$",
+          "errorMessage": "Please enter valid Chassis Number"
+        }
+      ]
+    },
+    {
+      "fieldId": "PreviousInsurerName",
+      "fieldType": "input",
+      "label": "Previous Insurer Name",
+      "info": "Previous Insurer Name",
+      "value": "",
+      "isSearchable": true,
+      "fetch": false,
+      "constraints": null,
+      "error": false,
+      "errorMessage": "",
+      "attributes": {
+        "placeholder": "Previous Insurer Name",
+        "required": true,
+        "width": "100%",
+        "disabled": true,
+        "type": "text"
+      },
+      "validations": [
+        {
+          "type": "required",
+          "errorMessage": "previous Insurer Name is required"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "className": "",
+  "titleText": "Need some more details to show the best quote for You!",
+  "fields": [
+    {
+      "key": 1,
+      "compoundFieldId": 1,
+      "inputType": "tabs",
+      "defaultValue": "",
+      "className":"button-cd-1",
+      "options": [
+        {
+          "id": 1,
+          "name": "Yes"
+        },
+        {
+          "id": 0,
+          "name": "No"
+        }
+      ],
+      "fieldId": "hasOfficeSpace",
+      "reqParamName": "hasOfficeSpace",
+      "info": "Do you own a property?",
+      "label": "",
+      "constraints": null,
+      "validations": [
+        {
+          "type": "required",
+          "errorMessage": "This field is required"
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "compoundFieldId": 1,
+      "inputType": "tabs",
+      "defaultValue": "",
+      "className":"button-cd-1",
+      "options": [
+        {
+          "id": 1,
+          "name": "Yes"
+        },
+        {
+          "id": 0,
+          "name": "No"
+        }
+      ],
+      "fieldId": "hasBuildingCladding",
+      "reqParamName": "hasBuildingCladding",
+      "info": "Is the Building With the Cladding?",
+      "label": "",
+      "attributes": {
+        "tooltip": "The material applied to the external surfaces of a building, typically for protection, insulation, or aesthetic reasons."
+      },
+      "constraints": null,
+      "validations": [
+        {
+          "type": "required",
+          "errorMessage": "This field is required"
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "inputType": "tabs",
+      "defaultValue": "",
+      "fieldId": "numberOfCompanyOffices",
+      "className":"button-cd-1",
+      "reqParamName": "numberOfCompanyOffices",
+      "info": "How many business Premises do you have?",
+      "fetchOptions": {
+        "url": "$baseUrl/user/CompanyOfficesOptions",
+        "param": null,
+        "idKey": "id",
+        "valueKey": "name",
+        "async": false
+      },
+      "constraints": null,
+      "validations": [
+        {
+          "type": "required",
+          "errorMessage": "This field is required"
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "defaultValue": "",
+      "inputType": "dropdown",
+      "fieldId": "classOfConstructionId",
+      "reqParamName": "classOfConstructionId",
+      "info": "Class of Construction?",
+      "label": "Class of Construction",
+      "fetchOptions": {
+        "url": "$baseUrl/user/classOfConstructions",
+        "param": null,
+        "idKey": "id",
+        "valueKey": "name",
+        "async": false
+      },
+      "constraints": null,
+      "validations": [
+        {
+          "type": "required",
+          "errorMessage": "This field is required"
+        }
+      ],
+      "attributes": {
+        "isSearchable": true
+      }
+    },
+    {
+      "key": 1,
+      "defaultValue": "",
+      "inputType": "tabs",
+      "attributes": {
+        "type": "checkbox"
+      },
+      "info": "Number of floors in the building?",
+      "label": "Please Select",
+      "fieldId": "numberOfOfficeFloor",
+      "className":"button-cd-1",
+      "reqParamName": "numberOfOfficeFloor",
+      "fetchOptions": {
+        "url": "$baseUrl/user/OfficeFloorOptions",
+        "param": null,
+        "idKey": "id",
+        "valueKey": "name",
+        "async": false
+      },
+      "constraints": null,
+      "validations": [
+        {
+          "type": "required",
+          "errorMessage": "This field is required"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "fieldId": "submit",
+    "inputType": "button",
+    "label": "Submit",
+    "submitOnChange": true
+  }
+}
